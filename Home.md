@@ -1,3 +1,9 @@
+# Table of Contents
+
+1.[My Topic Title](#Header-1)
+
+2.[My Topic subtitle](##Header-2)
+
 # Header 1
 Here's my text
 | col1 | col2| col3 |
