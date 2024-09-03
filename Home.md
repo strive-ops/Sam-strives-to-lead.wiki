@@ -7,3 +7,5 @@ Here's my text
 ### Header 3
 
 Welcome to the Sam-strives-to-lead wiki!
+
+[reachsam1994@gmail.com](mailto:reachsam1994@gmail.com)
